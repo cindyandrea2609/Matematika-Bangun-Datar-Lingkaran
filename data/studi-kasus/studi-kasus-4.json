@@ -1,0 +1,89 @@
+{
+    "id": "studi-kasus-4",
+    "judul": "Studi Kasus 4: Perancangan Taman Air Mancur Melingkar",
+    "topik": "Keliling Juring, Luas Juring, dan Tembereng",
+    "cerita": "Sebuah taman berbentuk lingkaran memiliki jari-jari R = 10 m. Akan dibuat jalur setapak (Path) membentuk keliling juring dengan sudut pusat α = 72° dengan biaya paving Rp 20.000/meter. Sisa area tembereng ditanami bunga. (Gunakan π = 3,14).",
+    "data_diketahui": {
+        "R": 10,
+        "sudut_pusat": 72,
+        "biaya_paving_per_m": 20000,
+        "pi": 3.14
+    },
+    "pertanyaan": [
+        {
+            "no": 1,
+            "tipe": "pilihan_ganda",
+            "soal": "Berapakah panjang busur yang dibentuk oleh sudut pusat 72° (dalam meter)?",
+            "pilihan": [
+                "6,28 m",
+                "12,56 m",
+                "31,4 m",
+                "15,7 m"
+            ],
+            "jawaban": [
+                "12,56 m"
+            ],
+            "pembahasan": "Panjang busur = (72° / 360°) × 2 × 3,14 × 10 = (1/5) × 62,8 = 12,56 m."
+        },
+        {
+            "no": 2,
+            "tipe": "pilihan_ganda",
+            "soal": "Berapakah total panjang Keliling Juring (Panjang Busur + 2 Jari-jari) yang akan dipasangi paving block?",
+            "pilihan": [
+                "26,28 m",
+                "32,56 m",
+                "41,4 m",
+                "22,56 m"
+            ],
+            "jawaban": [
+                "32,56 m"
+            ],
+            "pembahasan": "Keliling juring = Panjang busur + 2R = 12,56 + (2 × 10) = 32,56 m."
+        },
+        {
+            "no": 3,
+            "tipe": "benar_salah",
+            "soal": "Total biaya pemasangan paving block (untuk Keliling Juring) adalah Rp 451.200,00.",
+            "pilihan": [
+                "Benar",
+                "Salah"
+            ],
+            "jawaban": [
+                "Salah"
+            ],
+            "pembahasan": "Biaya sebenarnya = 32,56 m × Rp 20.000 = Rp 651.200,00 (bukan Rp 451.200,00)."
+        },
+        {
+            "no": 4,
+            "tipe": "multi_jawaban",
+            "soal": "Manakah pernyataan yang benar mengenai juring dan tembereng?",
+            "pilihan": [
+                "Juring lingkaran mencakup area tembereng.",
+                "Sudut 72° setara dengan 1/5 bagian lingkaran.",
+                "Luas juring adalah 1/5 dari luas total lingkaran.",
+                "Tembereng adalah area yang dibatasi oleh busur dan apotema."
+            ],
+            "jawaban": [
+                "Juring lingkaran mencakup area tembereng.",
+                "Sudut 72° setara dengan 1/5 bagian lingkaran.",
+                "Luas juring adalah 1/5 dari luas total lingkaran."
+            ],
+            "pembahasan": "72°/360° = 1/5 bagian lingkaran. Tembereng adalah bagian dalam juring (dibatasi busur dan tali busur, bukan apotema)."
+        },
+        {
+            "no": 5,
+            "tipe": "multi_jawaban",
+            "soal": "Jika biaya pemasangan paving block hanya dihitung berdasarkan panjang busur saja (bukan keliling juring), berapakah total biayanya?",
+            "pilihan": [
+                "Rp 251.200,00",
+                "Rp 200.000,00",
+                "Rp 125.600,00",
+                "Rp 157.000,00"
+            ],
+            "jawaban": [
+                "Rp 251.200,00"
+            ],
+            "pembahasan": "Biaya busur saja = 12,56 m × Rp 20.000 = Rp 251.200,00."
+        }
+    ]
+}

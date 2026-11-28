@@ -1,0 +1,92 @@
+{
+    "id": "studi-kasus-5",
+    "judul": "Studi Kasus 5: Analisis Posisi Jarum Jam",
+    "topik": "Sudut Pusat, Panjang Busur, dan Luas Juring pada Jam Dinding",
+    "cerita": "Sebuah jam dinding berbentuk lingkaran memiliki jari-jari R = 15 cm. Jarum jam berputar 360° dalam 12 jam (0,5°/menit), sedangkan jarum menit berputar 360° dalam 60 menit (6°/menit).",
+    "data_diketahui": {
+        "R": 15,
+        "satuan": "cm",
+        "kecepatan_jarum_jam": "30°/jam",
+        "kecepatan_jarum_menit": "6°/menit"
+    },
+    "pertanyaan": [
+        {
+            "no": 1,
+            "tipe": "pilihan_ganda",
+            "soal": "Berapakah besar sudut terkecil yang dibentuk oleh jarum jam dan jarum menit pada pukul 09.00?",
+            "pilihan": [
+                "30°",
+                "90°",
+                "180°",
+                "270°"
+            ],
+            "jawaban": [
+                "90°"
+            ],
+            "pembahasan": "Pada pukul 09.00, jarum jam di angka 9 dan jarum menit di angka 12 (berjarak 3 angka × 30° = 90°)."
+        },
+        {
+            "no": 2,
+            "tipe": "pilihan_ganda",
+            "soal": "Berapakah besar sudut pusat yang ditempuh jarum jam selama 4 jam?",
+            "pilihan": [
+                "120°",
+                "150°",
+                "180°",
+                "240°"
+            ],
+            "jawaban": [
+                "120°"
+            ],
+            "pembahasan": "Dalam 1 jam jarum jam bergerak 360°/12 = 30°. Selama 4 jam = 4 × 30° = 120°."
+        },
+        {
+            "no": 3,
+            "tipe": "benar_salah",
+            "soal": "Panjang busur yang dilalui ujung jarum menit selama 15 menit adalah sama dengan panjang busur yang dilalui ujung jarum jam selama 3 jam.",
+            "pilihan": [
+                "Benar",
+                "Salah"
+            ],
+            "jawaban": [
+                "Benar"
+            ],
+            "pembahasan": "Keduanya menempuh sudut pusat yang sama yaitu 90° (1/4 putaran) pada lingkaran berjari-jari sama (R = 15 cm)."
+        },
+        {
+            "no": 4,
+            "tipe": "multi_jawaban",
+            "soal": "Pada pukul 09.30, jarum jam bergerak x derajat dari angka 9. Manakah pernyataan yang benar?",
+            "pilihan": [
+                "Sudut yang dibentuk jarum menit dari angka 12 adalah 180°.",
+                "Jarum jam bergerak 15° dari angka 9.",
+                "Sudut pusat total antara jarum jam dan jarum menit adalah 105°.",
+                "Jarum jam bergerak 30° per jam."
+            ],
+            "jawaban": [
+                "Sudut yang dibentuk jarum menit dari angka 12 adalah 180°.",
+                "Jarum jam bergerak 15° dari angka 9.",
+                "Sudut pusat total antara jarum jam dan jarum menit adalah 105°.",
+                "Jarum jam bergerak 30° per jam."
+            ],
+            "pembahasan": "Pada 09.30, jarum menit di angka 6 (180°), jarum jam di tengah antara 9 dan 10 (270° + 15° = 285°). Selisih sudut = 285° - 180° = 105°."
+        },
+        {
+            "no": 5,
+            "tipe": "multi_jawaban",
+            "soal": "Jika jam dinding tersebut dicat pada area juring yang dibatasi oleh pukul 12.00 hingga 04.00, manakah pernyataan yang benar?",
+            "pilihan": [
+                "Sudut pusatnya adalah 120°.",
+                "Luas juring adalah 1/3 dari luas total lingkaran.",
+                "Luas juring yang dicat adalah 75π cm².",
+                "Luas juring yang dicat adalah 1/4 dari luas total lingkaran."
+            ],
+            "jawaban": [
+                "Sudut pusatnya adalah 120°.",
+                "Luas juring adalah 1/3 dari luas total lingkaran.",
+                "Luas juring yang dicat adalah 75π cm²."
+            ],
+            "pembahasan": "Pukul 12.00 ke 04.00 = 4 jam = 120° (1/3 lingkaran). Luas juring = (1/3) × π × 15² = (1/3) × 225π = 75π cm²."
+        }
+    ]
+}

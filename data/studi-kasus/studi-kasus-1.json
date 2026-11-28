@@ -1,0 +1,89 @@
+{
+    "id": "studi-kasus-1",
+    "judul": "Studi Kasus 1: Optimasi Desain Logo Perusahaan",
+    "topik": "Perubahan Proporsional Keliling dan Luas",
+    "cerita": "Sebuah perusahaan ingin memperbesar logo berbentuk lingkaran dengan jari-jari awal R1 = 10 cm. Mereka memutuskan menggandakan keliling logo menjadi K2 = 2 × K1.",
+    "data_diketahui": {
+        "R1": 10,
+        "satuan": "cm",
+        "skala_keliling": 2
+    },
+    "pertanyaan": [
+        {
+            "no": 1,
+            "tipe": "pilihan_ganda",
+            "soal": "Berapakah jari-jari baru (R2) agar kelilingnya menjadi dua kali lipat (2 × K1)?",
+            "pilihan": [
+                "14 cm",
+                "20 cm",
+                "40 cm",
+                "30 cm"
+            ],
+            "jawaban": [
+                "20 cm"
+            ],
+            "pembahasan": "Karena keliling sebanding lurus dengan jari-jari (K = 2πr), jika keliling dikali 2 maka R2 = 2 × 10 cm = 20 cm."
+        },
+        {
+            "no": 2,
+            "tipe": "pilihan_ganda",
+            "soal": "Jika jari-jari diperbesar 2 kali lipat (R2 = 2R1), berapakah perbandingan luas logo baru (L2) terhadap luas logo awal (L1)?",
+            "pilihan": [
+                "2 : 1",
+                "4 : 1",
+                "8 : 1",
+                "16 : 1"
+            ],
+            "jawaban": [
+                "4 : 1"
+            ],
+            "pembahasan": "Perubahan luas mengikuti kuadrat faktor skala (k²). Untuk k = 2, maka L2 : L1 = 2² : 1 = 4 : 1."
+        },
+        {
+            "no": 3,
+            "tipe": "benar_salah",
+            "soal": "Menggandakan jari-jari (2 kali lipat) akan menyebabkan luasnya bertambah 4 kali lipat.",
+            "pilihan": [
+                "Benar",
+                "Salah"
+            ],
+            "jawaban": [
+                "Benar"
+            ],
+            "pembahasan": "L2 = π(2R1)² = 4πR1² = 4 × L1."
+        },
+        {
+            "no": 4,
+            "tipe": "multi_jawaban",
+            "soal": "Manakah pernyataan yang benar jika jari-jari (R) ditingkatkan n kali lipat?",
+            "pilihan": [
+                "Keliling baru (Kbaru) akan menjadi n kali keliling awal.",
+                "Luas baru (Lbaru) akan menjadi 2n kali luas awal.",
+                "Kbaru / Kawal = Rbaru / Rawal.",
+                "Luas akan meningkat secara kuadratik terhadap perubahan jari-jari."
+            ],
+            "jawaban": [
+                "Keliling baru (Kbaru) akan menjadi n kali keliling awal.",
+                "Kbaru / Kawal = Rbaru / Rawal.",
+                "Luas akan meningkat secara kuadratik terhadap perubahan jari-jari."
+            ],
+            "pembahasan": "Keliling meningkat secara linear (n kali), sedangkan luas meningkat secara kuadratik (n² kali, bukan 2n)."
+        },
+        {
+            "no": 5,
+            "tipe": "multi_jawaban",
+            "soal": "Jika jari-jari logo diubah menjadi R3 = 15 cm dari R1 = 10 cm, manakah rasio perbandingan luas baru (L3) terhadap luas awal (L1)?",
+            "pilihan": [
+                "3 : 2",
+                "9 : 4",
+                "15 : 10",
+                "2,25 : 1"
+            ],
+            "jawaban": [
+                "9 : 4",
+                "2,25 : 1"
+            ],
+            "pembahasan": "Faktor skala k = 15/10 = 3/2 = 1,5. Maka L3 : L1 = (3/2)² = 9 : 4 atau 2,25 : 1."
+        }
+    ]
+}

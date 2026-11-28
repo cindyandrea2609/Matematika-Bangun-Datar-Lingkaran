@@ -1,0 +1,213 @@
+{
+    "mata_pelajaran": "Matematika",
+    "kelas": 7,
+    "jenjang": "SMP/MTs",
+    "semester": 1,
+    "bab": "Bangun Datar - Lingkaran",
+    "konstanta_pi": {
+        "pecahan": "22/7",
+        "desimal": 3.14
+    },
+    "materi": [
+        {
+            "id": "unsur-lingkaran",
+            "judul": "1. Lingkaran dan Unsur-Unsurnya",
+            "ringkasan": "Lingkaran adalah kumpulan titik-titik pada bidang datar yang berjarak sama terhadap satu titik tertentu (titik pusat).",
+            "unsur": [
+                {
+                    "nama": "Titik Pusat (P)",
+                    "deskripsi": "Titik yang terletak tepat di tengah-tengah lingkaran."
+                },
+                {
+                    "nama": "Jari-jari (r)",
+                    "deskripsi": "Garis yang menghubungkan titik pusat dengan titik pada keliling lingkaran."
+                },
+                {
+                    "nama": "Diameter (d)",
+                    "deskripsi": "Garis lurus yang menghubungkan dua titik pada keliling lingkaran dan melewati titik pusat (d = 2r)."
+                },
+                {
+                    "nama": "Busur",
+                    "deskripsi": "Garis lengkung yang merupakan bagian dari keliling lingkaran."
+                },
+                {
+                    "nama": "Tali Busur",
+                    "deskripsi": "Garis lurus yang menghubungkan dua titik pada keliling lingkaran tanpa melewati titik pusat."
+                },
+                {
+                    "nama": "Juring",
+                    "deskripsi": "Daerah di dalam lingkaran yang dibatasi oleh dua jari-jari dan sebuah busur."
+                },
+                {
+                    "nama": "Tembereng",
+                    "deskripsi": "Daerah di dalam lingkaran yang dibatasi oleh tali busur dan busur."
+                },
+                {
+                    "nama": "Apotema",
+                    "deskripsi": "Garis tegak lurus dari titik pusat ke tali busur."
+                }
+            ]
+        },
+        {
+            "id": "keliling-luas",
+            "judul": "2. Keliling dan Luas Lingkaran",
+            "ringkasan": "Keliling adalah panjang lintasan mengelilingi lingkaran. Luas mencakup seluruh area permukaan di dalam lingkaran.",
+            "rumus": {
+                "keliling_r": "K = 2 × π × r",
+                "keliling_d": "K = π × d",
+                "luas": "L = π × r²"
+            },
+            "contoh_soal": [
+                {
+                    "diketahui": "r = 14 cm, π = 22/7",
+                    "penyelesaian": [
+                        "K = 2 × (22/7) × 14 = 88 cm",
+                        "L = (22/7) × 14 × 14 = 616 cm²"
+                    ]
+                },
+                {
+                    "diketahui": "d = 40 cm (maka r = 20 cm), π = 3,14",
+                    "penyelesaian": [
+                        "K = 3,14 × 40 = 125,6 cm",
+                        "L = 3,14 × 20 × 20 = 1.256 cm²"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "busur-juring",
+            "judul": "3. Panjang Busur dan Luas Juring",
+            "ringkasan": "Panjang busur dan luas juring sebanding dengan perbandingan sudut pusat (α atau θ) terhadap sudut satu putaran penuh (360°).",
+            "rumus": {
+                "panjang_busur": "(sudut / 360°) × 2 × π × r",
+                "luas_juring": "(sudut / 360°) × π × r²",
+                "keliling_juring": "Panjang Busur + 2r"
+            },
+            "contoh_soal": [
+                {
+                    "judul": "Panjang Busur",
+                    "diketahui": "r = 14 cm, sudut pusat = 90°, π = 22/7",
+                    "langkah": [
+                        "Panjang busur = (90° / 360°) × 2 × (22/7) × 14",
+                        "= (1/4) × 88 = 22 cm"
+                    ]
+                },
+                {
+                    "judul": "Luas Juring",
+                    "diketahui": "r = 7 cm, sudut pusat = 60°, π = 22/7",
+                    "langkah": [
+                        "Luas juring = (60° / 360°) × (22/7) × 7²",
+                        "= (1/6) × 154 = 77/3 cm² (≈ 25,67 cm²)"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "perubahan-proporsional",
+            "judul": "4. Perubahan Proporsional Bangun Datar",
+            "ringkasan": "Jika ukuran panjang/jari-jari dikalikan faktor skala k, keliling ikut dikali k, sedangkan luas dikali k².",
+            "rumus": {
+                "keliling_baru": "k × Keliling Lama",
+                "luas_baru": "k² × Luas Lama"
+            },
+            "contoh_soal": [
+                {
+                    "diketahui": "Jari-jari diperbesar 2 kali (k = 2)",
+                    "langkah": [
+                        "Keliling menjadi 2 kali lipat",
+                        "Luas menjadi 2² = 4 kali lipat"
+                    ]
+                }
+            ]
+        }
+    ],
+    "kalkulator_lingkaran": {
+        "tersedia_input": [
+            "r",
+            "d",
+            "luas",
+            "keliling",
+            "sudut_pusat",
+            "pi"
+        ],
+        "opsi_pi": [
+            "22/7",
+            3.14
+        ]
+    },
+    "flip_cards": [
+        {
+            "id": 1,
+            "soal": "Diameter lingkaran = 28 cm (π = 22/7). Berapa Kelilingnya (cm)?",
+            "jawaban_angka": 88,
+            "satuan": "cm",
+            "penyelesaian": "K = π × d = (22/7) × 28 = 88 cm."
+        },
+        {
+            "id": 2,
+            "soal": "Diameter lingkaran = 28 cm (π = 22/7). Berapa Luasnya (cm²)?",
+            "jawaban_angka": 616,
+            "satuan": "cm²",
+            "penyelesaian": "r = 28 / 2 = 14 cm. L = π × r² = (22/7) × 14 × 14 = 616 cm²."
+        },
+        {
+            "id": 3,
+            "soal": "Jari-jari = 10 cm, sudut pusat = 72° (π = 3,14). Berapa panjang busurnya (cm)?",
+            "jawaban_angka": 12.56,
+            "satuan": "cm",
+            "penyelesaian": "Panjang busur = (72/360) × 2 × 3,14 × 10 = (1/5) × 62,8 = 12,56 cm."
+        },
+        {
+            "id": 4,
+            "soal": "Jari-jari = 10 cm, sudut pusat = 72° (π = 3,14). Berapa luas juringnya (cm²)?",
+            "jawaban_angka": 62.8,
+            "satuan": "cm²",
+            "penyelesaian": "Luas juring = (72/360) × 3,14 × 10² = (1/5) × 314 = 62,8 cm²."
+        },
+        {
+            "id": 5,
+            "soal": "Jika jari-jari lingkaran diperbesar 3 kali lipat, luasnya jadi berapa kali lipat dari luas awal?",
+            "jawaban_angka": 9,
+            "satuan": "kali",
+            "penyelesaian": "Faktor skala k = 3, maka luas berubah k² = 3² = 9 kali lipat."
+        }
+    ],
+    "kuis_singkat": [
+        {
+            "id": 1,
+            "pertanyaan": "Garis yang menghubungkan titik pusat ke tali busur secara tegak lurus disebut...",
+            "pilihan": [
+                "Juring",
+                "Tembereng",
+                "Apotema",
+                "Busur"
+            ],
+            "jawaban_benar": "Apotema",
+            "pembahasan": "Apotema adalah garis tegak lurus dari titik pusat ke tali busur."
+        },
+        {
+            "id": 2,
+            "pertanyaan": "Besar sudut pusat busur 22 m pada lingkaran berjari-jari 14 m (π = 22/7) adalah...",
+            "pilihan": [
+                "60°",
+                "90°",
+                "120°",
+                "180°"
+            ],
+            "jawaban_benar": "90°",
+            "pembahasan": "Keliling penuh = 2 × (22/7) × 14 = 88 m. 22/88 = 1/4 lingkaran, dan 1/4 × 360° = 90°."
+        },
+        {
+            "id": 3,
+            "pertanyaan": "Ban berdiameter 70 cm (π = 22/7) berputar 2.500 kali. Jarak yang ditempuh dalam km adalah...",
+            "pilihan": [
+                "2,2 km",
+                "5,5 km",
+                "550 km",
+                "55 km"
+            ],
+            "jawaban_benar": "5,5 km",
+            "pembahasan": "K = (22/7) × 70 = 220 cm = 2,2 m. Jarak = 2.500 × 2,2 m = 5.500 m = 5,5 km."
+        }
+    ]
+}

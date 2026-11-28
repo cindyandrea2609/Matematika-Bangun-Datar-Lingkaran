@@ -1,0 +1,90 @@
+{
+    "id": "studi-kasus-3",
+    "judul": "Studi Kasus 3: Perhitungan Biaya Pengecatan Jembatan Melengkung",
+    "topik": "Panjang Busur dan Luas Juring",
+    "cerita": "Bagian melengkung jembatan memiliki panjang busur L = 22 meter, dari lingkaran berjari-jari R = 14 meter. Area juring di bawah lengkungan akan dicat dengan biaya Rp 5.000 per m². (Gunakan π = 22/7).",
+    "data_diketahui": {
+        "L_busur": 22,
+        "R": 14,
+        "biaya_per_m2": 5000,
+        "pi": "22/7"
+    },
+    "pertanyaan": [
+        {
+            "no": 1,
+            "tipe": "pilihan_ganda",
+            "soal": "Berapakah besar sudut pusat (α) yang dibentuk oleh busur jembatan (dalam derajat)?",
+            "pilihan": [
+                "60°",
+                "90°",
+                "120°",
+                "180°"
+            ],
+            "jawaban": [
+                "90°"
+            ],
+            "pembahasan": "Keliling penuh = 2 × (22/7) × 14 = 88 m. Sudut pusat = (22 / 88) × 360° = (1/4) × 360° = 90°."
+        },
+        {
+            "no": 2,
+            "tipe": "pilihan_ganda",
+            "soal": "Berapakah luas area (juring) yang akan dicat di bawah lengkungan jembatan (dalam m²)?",
+            "pilihan": [
+                "308 m²",
+                "154 m²",
+                "77 m²",
+                "108 m²"
+            ],
+            "jawaban": [
+                "154 m²"
+            ],
+            "pembahasan": "Luas juring = (90° / 360°) × (22/7) × 14² = (1/4) × 616 = 154 m²."
+        },
+        {
+            "no": 3,
+            "tipe": "benar_salah",
+            "soal": "Total biaya pengecatan untuk area juring tersebut adalah Rp 770.000,00.",
+            "pilihan": [
+                "Benar",
+                "Salah"
+            ],
+            "jawaban": [
+                "Benar"
+            ],
+            "pembahasan": "Total biaya = 154 m² × Rp 5.000 = Rp 770.000,00."
+        },
+        {
+            "no": 4,
+            "tipe": "multi_jawaban",
+            "soal": "Manakah pernyataan yang benar mengenai proporsi panjang busur terhadap keliling lingkaran penuh?",
+            "pilihan": [
+                "Busur 22 m setara dengan 1/4 keliling lingkaran.",
+                "Busur 22 m setara dengan 1/6 keliling lingkaran.",
+                "Busur ini membentuk sudut pusat 90°.",
+                "Keliling lingkaran penuh adalah 88 meter."
+            ],
+            "jawaban": [
+                "Busur 22 m setara dengan 1/4 keliling lingkaran.",
+                "Busur ini membentuk sudut pusat 90°.",
+                "Keliling lingkaran penuh adalah 88 meter."
+            ],
+            "pembahasan": "Keliling lingkaran = 88 m, sehingga 22 m adalah 22/88 = 1/4 bagian lingkaran (sudut pusat 90°)."
+        },
+        {
+            "no": 5,
+            "tipe": "multi_jawaban",
+            "soal": "Jika jari-jari R diubah menjadi 7 meter (setengahnya), manakah pernyataan yang benar?",
+            "pilihan": [
+                "Luas juring akan menjadi 1/2 kali luas juring awal (saat R = 14 m).",
+                "Sudut pusat α akan tetap sama jika panjang busur tetap 22 m.",
+                "Luas juring akan menjadi 1/4 kali luas juring awal.",
+                "Panjang busur yang baru (dengan sudut pusat α yang sama) akan menjadi 11 m."
+            ],
+            "jawaban": [
+                "Luas juring akan menjadi 1/4 kali luas juring awal.",
+                "Panjang busur yang baru (dengan sudut pusat α yang sama) akan menjadi 11 m."
+            ],
+            "pembahasan": "Jika R dikali 1/2, maka panjang busur ikut dikali 1/2 (menjadi 11 m), dan luas juring dikali (1/2)² = 1/4 kali luas awal."
+        }
+    ]
+}

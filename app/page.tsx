@@ -1,69 +1,113 @@
-import Image from "next/image";
+"use client";
 
-export default function Home() {
+import { useRouter } from "next/navigation";
+import { useState, type FormEvent } from "react";
+import { HERO_OPTIONS } from "@/lib/data";
+import { saveProfile, useStudentProfile } from "@/lib/storage";
+import type { HeroOption } from "@/types";
+
+export default function OnboardingPage() {
+  const router = useRouter();
+  const existingProfile = useStudentProfile();
+
+  const [nama, setNama] = useState("");
+  const [selectedHero, setSelectedHero] = useState<HeroOption>(HERO_OPTIONS[0]);
+  const [error, setError] = useState("");
+
+  const displayName = nama || existingProfile?.nama || "";
+  const activeHero =
+    nama === "" && existingProfile?.hero ? existingProfile.hero : selectedHero;
+
+  function handleSubmit(e: FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    const trimmed = displayName.trim();
+    if (!trimmed) {
+      setError("Yuk isi namamu dulu sebelum mulai!");
+      return;
+    }
+
+    saveProfile(trimmed, activeHero);
+    router.push("/menu");
+  }
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <div className="flex-1 flex flex-col justify-center gap-5 py-2">
+      <section className="nb-card bg-[#2563EB] text-white p-5 animate-nb-enter">
+        <div className="inline-block bg-[#FACC15] text-[#111827] border-2 border-[#111827] shadow-[2px_2px_0_#111827] rounded-lg px-2.5 py-1 text-xs font-bold mb-3">
+          Matematika SMP Kelas 7
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+        <h1 className="font-display text-2xl font-bold leading-tight mb-2 text-white">
+          Halo! Siap Menjelajah Dunia Lingkaran?
+        </h1>
+        <p className="text-sm text-white/95 leading-relaxed">
+          Masukkan namamu dan pilih hero pendamping belajar. Semua progresmu
+          tersimpan selama sesi belajar ini.
+        </p>
+      </section>
+
+      <form
+        onSubmit={handleSubmit}
+        className="nb-card bg-white text-[#111827] p-5 space-y-5 animate-nb-enter-delay"
+      >
+        <div>
+          <label
+            htmlFor="student-name"
+            className="block font-display font-bold text-sm text-[#111827] mb-2"
           >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+            Nama Panggilanmu
+          </label>
+          <input
+            id="student-name"
+            type="text"
+            value={displayName}
+            onChange={(e) => {
+              setNama(e.target.value);
+              if (error) setError("");
+            }}
+            placeholder="Contoh: Budi atau Siti"
+            maxLength={30}
+            className="nb-input w-full px-4 py-3 text-base font-semibold text-[#111827] placeholder:text-[#111827]/40"
+          />
+          {error && (
+            <p className="mt-2 text-xs font-bold text-red-600">{error}</p>
+          )}
         </div>
-      </main>
+
+        <div>
+          <span className="block font-display font-bold text-sm text-[#111827] mb-2.5">
+            Pilih Hero Belajarmu
+          </span>
+          <div className="grid grid-cols-3 gap-2.5">
+            {HERO_OPTIONS.map((hero) => {
+              const isSelected = activeHero.id === hero.id;
+              return (
+                <button
+                  key={hero.id}
+                  type="button"
+                  onClick={() => setSelectedHero(hero)}
+                  aria-pressed={isSelected}
+                  className={`nb-btn flex flex-col items-center justify-center py-3 px-2 gap-1 transition-colors ${
+                    isSelected
+                      ? "bg-[#FACC15] text-[#111827]"
+                      : "bg-[#FFFDF7] text-[#111827] hover:bg-[#FEF9C3]"
+                  }`}
+                >
+                  <span className="text-3xl leading-none">{hero.emoji}</span>
+                  <span className="text-xs font-bold">{hero.name}</span>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
+        <button
+          type="submit"
+          className="nb-btn w-full bg-[#2563EB] text-white py-3.5 px-5 text-base flex items-center justify-center gap-2"
+        >
+          <span>Mulai Belajar</span>
+          <span>→</span>
+        </button>
+      </form>
     </div>
   );
 }

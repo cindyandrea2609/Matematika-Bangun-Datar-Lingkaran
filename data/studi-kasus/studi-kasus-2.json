@@ -1,0 +1,91 @@
+{
+    "id": "studi-kasus-2",
+    "judul": "Studi Kasus 2: Analisis Jarak Tempuh Ban Sepeda",
+    "topik": "Keliling Lingkaran dan Rotasi Roda",
+    "cerita": "Ban sepeda memiliki diameter D = 70 cm (R = 35 cm). Saat digunakan, ban tersebut berputar sebanyak 2.500 kali untuk menempuh suatu jarak. (Gunakan π = 22/7).",
+    "data_diketahui": {
+        "D": 70,
+        "R": 35,
+        "putaran": 2500,
+        "pi": "22/7"
+    },
+    "pertanyaan": [
+        {
+            "no": 1,
+            "tipe": "pilihan_ganda",
+            "soal": "Berapakah keliling ban sepeda tersebut dalam satuan meter?",
+            "pilihan": [
+                "2,2 m",
+                "220 cm",
+                "1,1 m",
+                "110 cm"
+            ],
+            "jawaban": [
+                "2,2 m"
+            ],
+            "pembahasan": "K = π × D = (22/7) × 70 = 220 cm = 2,2 meter."
+        },
+        {
+            "no": 2,
+            "tipe": "pilihan_ganda",
+            "soal": "Berapakah total jarak yang ditempuh sepeda (dalam km) setelah ban berputar 2.500 kali?",
+            "pilihan": [
+                "5,5 km",
+                "550 km",
+                "550 m",
+                "55 km"
+            ],
+            "jawaban": [
+                "5,5 km"
+            ],
+            "pembahasan": "Jarak = 2.500 × 2,2 m = 5.500 m = 5,5 km."
+        },
+        {
+            "no": 3,
+            "tipe": "benar_salah",
+            "soal": "Jika jarak yang ditempuh adalah 11 km, jumlah putaran ban adalah 5.000 kali.",
+            "pilihan": [
+                "Benar",
+                "Salah"
+            ],
+            "jawaban": [
+                "Benar"
+            ],
+            "pembahasan": "11 km = 11.000 m. Jumlah putaran = 11.000 m / 2,2 m = 5.000 kali."
+        },
+        {
+            "no": 4,
+            "tipe": "multi_jawaban",
+            "soal": "Jika kecepatan sepeda adalah 18 km/jam, manakah pernyataan yang benar?",
+            "pilihan": [
+                "136,36 putaran/menit (dibulatkan)",
+                "2,2 putaran/detik",
+                "1500 putaran/menit",
+                "Jarak tempuh per menit adalah 300 m."
+            ],
+            "jawaban": [
+                "136,36 putaran/menit (dibulatkan)",
+                "Jarak tempuh per menit adalah 300 m."
+            ],
+            "pembahasan": "18 km/jam = 18.000 m / 60 menit = 300 m/menit. Rotasi per menit = 300 m / 2,2 m ≈ 136,36 putaran/menit."
+        },
+        {
+            "no": 5,
+            "tipe": "multi_jawaban",
+            "soal": "Manakah rasio antara Keliling Ban (K) dan Jari-jari Ban (R)?",
+            "pilihan": [
+                "K : R = 2π : 1",
+                "K : R = 44 : 7",
+                "K : R adalah konstan untuk semua lingkaran.",
+                "K / R = 6,28 (dibulatkan)."
+            ],
+            "jawaban": [
+                "K : R = 2π : 1",
+                "K : R = 44 : 7",
+                "K : R adalah konstan untuk semua lingkaran.",
+                "K / R = 6,28 (dibulatkan)."
+            ],
+            "pembahasan": "Karena K = 2πR, maka K/R = 2π. Dengan π = 22/7 menjadi 44/7, dan dengan π = 3,14 menjadi 6,28 (berlaku konstan untuk semua lingkaran)."
+        }
+    ]
+}
